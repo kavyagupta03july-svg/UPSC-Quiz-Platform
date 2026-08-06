@@ -1,20 +1,43 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+
 </div>
 
-# Run and deploy your AI Studio app
+# UPSC Quiz Platform
 
-This contains everything you need to run your app locally.
+An interactive and comprehensive quiz application designed to help civil services aspirants prepare for the UPSC examination through structured mock tests and practice question sets.
 
-View your app in AI Studio: https://ai.studio/apps/08eaef64-f79d-424d-909e-a2a35199a3ae
+## 🚀 Features
 
-## Run Locally
+- **Subject-Wise Quizzes**: Practice modules categorized by UPSC syllabus (History, Polity, Geography, Economy, etc.).
+- **Timed Mock Tests**: Realistic exam environment simulation with countdown timers.
+- **Detailed Explanations**: Instant feedback with in-depth breakdowns for every correct/incorrect answer.
+- **Performance Analytics**: Dashboards to track score history, accuracy rates, and time taken per question.
 
-**Prerequisites:**  Node.js
+## 🛠️ Tech Stack
 
+- **Frontend**: [e.g., React.js / HTML, CSS, JavaScript]
+- **Backend**: [e.g., Node.js / Python / Firebase]
+- **Database**: [e.g., MongoDB / PostgreSQL / Firestore]
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🔧 Installation & Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd UPSC-Quiz-Platform
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   # Update this depending on your setup (e.g., npm install or pip install)
+   npm install
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm start
+   ```
+
+## 📄 License
+
+This project is licensed under the MIT License.
