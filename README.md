@@ -1,5 +1,5 @@
 <div align="center">
-
+<img width="1365" height="604" alt="image" src="https://github.com/user-attachments/assets/a22217ce-2267-4825-a279-0c32d4387aeb" />
 </div>
 
 # UPSC Quiz Platform
