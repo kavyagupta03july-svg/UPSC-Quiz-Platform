@@ -1,0 +1,6 @@
+{
+  "name": "UPSC Quiz Platform",
+  "description": "A quiz platform for UPSC students with practice/test modes and AI feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
